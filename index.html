@@ -7,7 +7,7 @@
 <meta property="og:title" content="Kutus Fried Chicken & Chips"><meta property="og:description" content="Taste the Crunch. Love Every Bite!"><meta property="og:type" content="website">
 <title>Kutus Fried Chicken & Chips | Taste the Crunch</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&family=Cormorant+Garamond:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%2311100f%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22none%22%20stroke%3D%22%23d8ad55%22%20stroke-width%3D%221.8%22%2F%3E%3Cg%20transform%3D%22rotate%28-8%2023%2027%29%22%3E%3Cpath%20d%3D%22M15%2013h5v17h-5zM22%2010h5v20h-5zM29%2013h5v17h-5z%22%20rx%3D%221%22%20fill%3D%22%23e8b94f%22%2F%3E%3Cpath%20d%3D%22M14%2029h21l-3%208H17z%22%20fill%3D%22%23c91f2b%22%2F%3E%3Cpath%20d%3D%22M17%2036h15l-2%205H19z%22%20fill%3D%22%23f1d08a%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2835%2031%29%20rotate%2835%29%22%3E%3Cpath%20d%3D%22M5%202c4-4%2010-2%2012%202%202%204-1%208-5%2011l-4%205-7-6%204-5C1%207%202%204%205%202z%22%20fill%3D%22%23d99a35%22%20stroke%3D%22%23f2ca75%22%20stroke-width%3D%221.3%22%2F%3E%3Cpath%20d%3D%22M2%2014l-3%204-3-3%203-4zM9%2017l-2%205-4-2%202-5z%22%20fill%3D%22%23f3d08a%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M13%2049h38%22%20stroke%3D%22%23d8ad55%22%20stroke-width%3D%221.3%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <link rel="stylesheet" href="styles.css">
 
@@ -66,13 +66,49 @@ h1,h2,h3,.section-head h2,.feature-copy h2,.story-copy h2,
   .identity small { font-size:7px !important; letter-spacing:.12em !important; }
   .logo-mark { width:38px !important; height:38px !important; }
 }
+/* Replace the old KF letters with the restaurant's chicken-and-chips emblem. */
+.logo-mark { overflow:hidden; border:0 !important; background:transparent !important; }
+.logo-mark svg { display:block; width:100%; height:100%; }
+.logo-mark span,.logo-mark b { display:none !important; }
+/* Improve legibility consistently across the full storefront, especially on phones. */
+body { font-size:16px; }
+.topline { font-size:10px !important; }
+.nav { font-size:12px !important; }
+.eyebrow { font-size:11px !important; letter-spacing:.19em !important; }
+.hero-kicker { font-size:13px !important; letter-spacing:.22em !important; }
+.hero-tagline { font-size:19px !important; }
+.hero-text,.feature-copy p,.story-copy p,.section-head>p,
+.order-banner p,.contact-title p { font-size:15px !important; line-height:1.75 !important; }
+.hero-proof { font-size:10px !important; gap:10px !important; line-height:1.6 !important; }
+.hero-side,.hero-scroll { font-size:10px !important; }
+.marquee-track { font-size:12px !important; }
+.button,.under-link { font-size:11px !important; }
+.filter { font-size:11px !important; }
+.search input { font-size:13px !important; }
+.product-category,.product-badge { font-size:10px !important; }
+.product p { font-size:13px !important; line-height:1.6 !important; }
+.price { font-size:15px !important; }
+.add-button { font-size:10px !important; }
+.menu-footnote { font-size:11px !important; line-height:1.6 !important; }
+.photo-note,.gallery-grid figcaption { font-size:10px !important; }
+.info-row small { font-size:10px !important; }
+.info-row b { font-size:14px !important; }
+.info-row p,.footer-bottom { font-size:12px !important; }
+@media (max-width:700px) {
+  .hero-kicker { font-size:12px !important; }
+  .hero-tagline { font-size:18px !important; }
+  .hero-text,.feature-copy p,.story-copy p,.section-head>p,
+  .order-banner p,.contact-title p { font-size:15px !important; }
+  .hero-proof { font-size:10px !important; flex-wrap:wrap; }
+  .logo-mark { width:52px !important; height:52px !important; }
+}
 </style>
 
 </head>
 <body>
 <div class="topline"><span class="live-dot"></span> FRESHLY PREPARED IN KUTUS <i>✦</i> BIG FLAVOUR. GOOD MOOD.</div>
 <header class="header" id="home">
- <a class="identity" href="#home"><span class="logo-mark">K<span>F</span><b>✦</b></span><span><strong>KUTUS</strong><small>FRIED CHICKEN & CHIPS</small></span></a>
+ <a class="identity" href="#home"><span class="logo-mark" aria-label="Kutus Chicken and Chips logo"><svg viewBox="0 0 64 64" role="img" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#11100f" stroke="#d8ad55" stroke-width="1.5"/><g transform="translate(3 2) rotate(-8 22 25)"><path d="M10 9h5v19h-5zM18 6h5v22h-5zM26 9h5v19h-5z" fill="#e8b94f"/><path d="M8 27h25l-3 9H11z" fill="#c91f2b"/><path d="M12 35h17l-2 6H14z" fill="#f1d08a"/></g><g transform="translate(37 30) rotate(35)"><path d="M5 2c4-4 10-2 12 2 2 4-1 8-5 11l-4 5-7-6 4-5C1 7 2 4 5 2z" fill="#d99a35" stroke="#f2ca75" stroke-width="1.3"/><path d="M2 14l-3 4-3-3 3-4zM9 17l-2 5-4-2 2-5z" fill="#f3d08a"/></g></svg></span><span><strong>KUTUS</strong><small>FRIED CHICKEN & CHIPS</small></span></a>
  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
  <nav class="nav" id="nav"><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#story">Our Story</a><a href="#offers">Why Us</a><a href="#contact">Find Us</a><a class="nav-cta" href="#menu">ORDER FOOD <b>↗</b></a></nav>
 </header>
@@ -114,7 +150,7 @@ h1,h2,h3,.section-head h2,.feature-copy h2,.story-copy h2,
 <section class="order-banner"><div class="banner-inner reveal"><div class="eyebrow"><span></span> GOOD FOOD IS JUST A MESSAGE AWAY</div><h2>HUNGRY?<br><em>WE'VE GOT YOU.</em></h2><p>Build your order, choose delivery or collection, then send it straight to us on WhatsApp.</p><a class="button button-red" href="#menu">LET'S GET YOU FED <b>↗</b></a></div></section>
 <section class="contact section-pad" id="contact"><div class="contact-title reveal"><div class="eyebrow dark"><span></span> COME THROUGH</div><h2>LET'S MAKE<br>IT <em>DELICIOUS.</em></h2><p>Your local flavour stop in Kutus, Kirinyaga County.</p></div><div class="contact-info reveal"><div class="info-row"><span>⌖</span><div><small>FIND US</small><b>Kutus, Kirinyaga County, Kenya</b><p>Message us for exact directions.</p></div></div><div class="info-row"><span>◷</span><div><small>OPENING HOURS</small><b>Hours to be confirmed</b><p>Chat with us to check availability.</p></div></div><div class="info-row"><span>☏</span><div><small>ORDERS & ENQUIRIES</small><b>WhatsApp: 0745710428</b><p>Home delivery and collection available.</p></div></div><a class="button button-dark" id="contactWhatsApp" href="#">CHAT WITH US <b>↗</b></a></div></section>
 </main>
-<footer class="footer"><a class="identity" href="#home"><span class="logo-mark">K<span>F</span><b>✦</b></span><span><strong>KUTUS</strong><small>FRIED CHICKEN & CHIPS</small></span></a><p>Taste the Crunch. Love Every Bite!</p><div class="footer-bottom"><span>© <span id="year"></span> Kutus Fried Chicken & Chips.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+<footer class="footer"><a class="identity" href="#home"><span class="logo-mark" aria-label="Kutus Chicken and Chips logo"><svg viewBox="0 0 64 64" role="img" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="12" fill="#11100f" stroke="#d8ad55" stroke-width="1.5"/><g transform="translate(3 2) rotate(-8 22 25)"><path d="M10 9h5v19h-5zM18 6h5v22h-5zM26 9h5v19h-5z" fill="#e8b94f"/><path d="M8 27h25l-3 9H11z" fill="#c91f2b"/><path d="M12 35h17l-2 6H14z" fill="#f1d08a"/></g><g transform="translate(37 30) rotate(35)"><path d="M5 2c4-4 10-2 12 2 2 4-1 8-5 11l-4 5-7-6 4-5C1 7 2 4 5 2z" fill="#d99a35" stroke="#f2ca75" stroke-width="1.3"/><path d="M2 14l-3 4-3-3 3-4zM9 17l-2 5-4-2 2-5z" fill="#f3d08a"/></g></svg></span><span><strong>KUTUS</strong><small>FRIED CHICKEN & CHIPS</small></span></a><p>Taste the Crunch. Love Every Bite!</p><div class="footer-bottom"><span>© <span id="year"></span> Kutus Fried Chicken & Chips.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
 <button class="cart-float" id="openCart"><span>YOUR ORDER</span><b id="cartCount">0</b><strong>↗</strong></button>
 <div class="scrim" id="scrim"></div><aside class="cart-panel" id="cartPanel" aria-hidden="true"><div class="cart-header"><div><small>MAKE IT A GOOD ONE</small><h3>Your Order</h3></div><button id="closeCart" aria-label="Close cart">×</button></div><div class="cart-lines" id="cartLines"><div class="empty"><span>✦</span><h4>Something delicious?</h4><p>Your order starts with a favourite from the menu.</p></div></div><div class="cart-checkout"><div class="cash-callout">PAYMENT <b>Cash on delivery / collection</b></div><label for="customerName">YOUR NAME</label><input id="customerName" placeholder="Name for the order"><label for="customerPhone">YOUR PHONE NUMBER</label><input id="customerPhone" type="tel" placeholder="e.g. 07xx xxx xxx"><label for="fulfilment">HOW WOULD YOU LIKE IT?</label><select id="fulfilment"><option value="Home delivery">Home delivery</option><option value="Collection">Collection</option></select><div id="addressWrap"><label for="deliveryAddress">DELIVERY LOCATION / DIRECTIONS</label><input id="deliveryAddress" placeholder="Estate, building, landmark or area"></div><label for="orderNotes">EXTRA NOTES (OPTIONAL)</label><textarea id="orderNotes" rows="2" placeholder="Any preferences or instructions?"></textarea><button class="button button-red submit-order" id="sendOrder">SEND ORDER ON WHATSAPP <b>↗</b></button><p class="cart-disclaimer">Your order is confirmed only after our team replies on WhatsApp. Delivery fee and final total will be confirmed before preparation.</p></div></aside>
 <div class="toast" id="toast" role="status"></div><a class="whatsapp-float" id="whatsappFloat" href="#" aria-label="Chat with Kutus Fried Chicken on WhatsApp">☏</a>
