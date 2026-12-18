@@ -9,7 +9,7 @@ window.KUTUS_CONFIG = {
   collectionAvailable: true,
   // Add your Supabase project URL and anon/public key to enable live menu + admin features.
   // These are safe to expose only when Row Level Security is enabled as documented in README.md.
-  supabaseUrl: "https://ujwskwzdcunrjmnqitem.supabase.co/rest/v1/",
+  supabaseUrl: "https://ujwskwzdcunrjmnqitem.supabase.co",
   supabaseAnonKey: "sb_publishable_ZJ9cWF4igp4_8b7aHBvlFQ_iGrKRfh6",
   // Optional: set the public Google Maps URL once the exact restaurant pin is known.
   mapsUrl: ""
