@@ -1,0 +1,13 @@
+// Suggested starter menu and prices in KSh. These are proposals, not confirmed business prices.
+// Update prices, descriptions and image URLs after checking actual food costs and portions.
+window.KUTUS_MENU = [
+ {id:"fc1",name:"Classic Crispy Chicken",category:"Fried Chicken",description:"Golden, crunchy chicken with a juicy centre.",price:250,tag:"BESTSELLER",size:"1 piece",image:"https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"fc2",name:"Crispy Chicken Duo",category:"Fried Chicken",description:"Two pieces of our signature crispy chicken.",price:450,tag:"GREAT VALUE",size:"2 pieces",image:"https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"wing1",name:"Chicken Wings",category:"Fried Chicken",description:"Juicy wings with a delicious golden finish.",price:450,tag:"",size:"6 pieces",image:"https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"chips1",name:"Golden French Fries",category:"Chips & Sides",description:"Crispy outside, fluffy inside. A timeless favourite.",price:150,tag:"CLASSIC",size:"Regular",image:"https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"chips2",name:"Masala Chips",category:"Chips & Sides",description:"Golden chips tossed in a bold masala-style sauce.",price:250,tag:"",size:"Regular",image:"https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"burger1",name:"Chicken Burger",category:"Burgers",description:"A delicious chicken burger for your next hunger fix.",price:350,tag:"",size:"1 burger",image:"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"combo1",name:"Chicken & Chips Combo",category:"Combos",description:"A crispy chicken piece paired with golden fries.",price:400,tag:"COMBO",size:"1 piece + fries",image:"https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"side1",name:"Sausage",category:"Chips & Sides",description:"A tasty snack or an easy add-on to your meal.",price:100,tag:"",size:"1 piece",image:"https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1000&q=88",available:true},
+ {id:"drink1",name:"Soft Drink",category:"Drinks",description:"A chilled soft drink to complete your meal.",price:100,tag:"",size:"500ml",image:"https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=88",available:true}
+];
