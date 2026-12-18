@@ -8,7 +8,66 @@
 <title>Kutus Fried Chicken & Chips | Taste the Crunch</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%2311100f%22%2F%3E%3Crect%20x%3D%227%22%20y%3D%227%22%20width%3D%2250%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22none%22%20stroke%3D%22%23d8ad55%22%20stroke-width%3D%221.8%22%2F%3E%3Cg%20transform%3D%22rotate%28-8%2023%2027%29%22%3E%3Cpath%20d%3D%22M15%2013h5v17h-5zM22%2010h5v20h-5zM29%2013h5v17h-5z%22%20rx%3D%221%22%20fill%3D%22%23e8b94f%22%2F%3E%3Cpath%20d%3D%22M14%2029h21l-3%208H17z%22%20fill%3D%22%23c91f2b%22%2F%3E%3Cpath%20d%3D%22M17%2036h15l-2%205H19z%22%20fill%3D%22%23f1d08a%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate%2835%2031%29%20rotate%2835%29%22%3E%3Cpath%20d%3D%22M5%202c4-4%2010-2%2012%202%202%204-1%208-5%2011l-4%205-7-6%204-5C1%207%202%204%205%202z%22%20fill%3D%22%23d99a35%22%20stroke%3D%22%23f2ca75%22%20stroke-width%3D%221.3%22%2F%3E%3Cpath%20d%3D%22M2%2014l-3%204-3-3%203-4zM9%2017l-2%205-4-2%202-5z%22%20fill%3D%22%23f3d08a%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M13%2049h38%22%20stroke%3D%22%23d8ad55%22%20stroke-width%3D%221.3%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <link rel="stylesheet" href="styles.css">
+
+<style id="kutus-brand-refresh">
+/* Premium Kutus identity and editorial headline typography */
+:root { --kutus-gold: #d8ad55; }
+.identity {
+  display:inline-flex; align-items:center; gap:14px; text-decoration:none;
+  min-width:max-content;
+}
+.identity > span:last-child {
+  display:flex; flex-direction:column; justify-content:center;
+  align-items:flex-start; gap:0; line-height:1;
+}
+.identity strong {
+  display:block; font-family:"Cormorant Garamond",Georgia,serif !important;
+  font-size:clamp(30px,3.15vw,43px) !important; line-height:.82 !important;
+  font-weight:800 !important; letter-spacing:.075em !important;
+  color:#f6f0e4 !important; text-transform:uppercase;
+  text-shadow:0 2px 16px rgba(0,0,0,.22);
+}
+.identity small {
+  display:block; margin-top:7px; font-family:"DM Sans",sans-serif !important;
+  font-size:clamp(9px,.88vw,11px) !important; line-height:1.2 !important;
+  font-weight:800 !important; letter-spacing:.22em !important;
+  color:var(--kutus-gold) !important; white-space:nowrap;
+}
+.logo-mark {
+  flex:0 0 auto; width:49px !important; height:49px !important;
+  display:grid; place-items:center; position:relative;
+  border:1px solid var(--kutus-gold) !important;
+  color:var(--kutus-gold) !important; font-family:"Cormorant Garamond",serif !important;
+  font-size:25px !important; font-weight:800 !important;
+}
+.logo-mark span { color:#fff !important; }
+.logo-mark b { color:var(--kutus-gold) !important; }
+h1,h2,h3,.section-head h2,.feature-copy h2,.story-copy h2,
+.contact-title h2,.banner-inner h2 {
+  font-family:"Playfair Display",Georgia,serif !important;
+  letter-spacing:-.035em;
+}
+.hero h1 { font-weight:900 !important; line-height:.98 !important; }
+.hero h1 em,.feature-copy h2 em,.story-copy h2 em,
+.gallery h2 em,.banner-inner h2 em,.contact-title h2 em {
+  font-family:"Cormorant Garamond",Georgia,serif !important;
+  font-weight:700 !important; letter-spacing:-.025em;
+}
+@media (max-width:700px) {
+  .identity { gap:10px; }
+  .identity strong { font-size:30px !important; letter-spacing:.055em !important; }
+  .identity small { font-size:8px !important; letter-spacing:.15em !important; margin-top:6px; }
+  .logo-mark { width:42px !important; height:42px !important; font-size:22px !important; }
+}
+@media (max-width:360px) {
+  .identity strong { font-size:26px !important; }
+  .identity small { font-size:7px !important; letter-spacing:.12em !important; }
+  .logo-mark { width:38px !important; height:38px !important; }
+}
+</style>
+
 </head>
 <body>
 <div class="topline"><span class="live-dot"></span> FRESHLY PREPARED IN KUTUS <i>✦</i> BIG FLAVOUR. GOOD MOOD.</div>
