@@ -1,1 +1,507 @@
 
+/* ==========================================
+   KUTUS FRIED CHICKEN
+   PREMIUM VISUAL EXPERIENCE — V1
+   Purple | White | Gold | Luxury
+========================================== */
+
+:root {
+  --premium-bg: #100d17;
+  --premium-dark: #21152f;
+  --premium-purple: #6d28d9;
+  --premium-violet: #8b5cf6;
+  --premium-light: #c4b5fd;
+  --premium-gold: #e7c78a;
+  --premium-white: #fbf9ff;
+}
+
+/* GLOBAL EXPERIENCE */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--premium-white);
+  color: #241d2d;
+}
+
+::selection {
+  background: var(--premium-violet);
+  color: white;
+}
+
+/* TOP ANNOUNCEMENT */
+.topline {
+  background: linear-gradient(
+    100deg,
+    #5b21b6,
+    #8b5cf6,
+    #6d28d9
+  );
+}
+
+.live-dot {
+  background: var(--premium-gold);
+  box-shadow: 0 0 15px var(--premium-gold);
+}
+
+/* NAVIGATION */
+.header {
+  background: rgba(19, 13, 29, .94);
+  backdrop-filter: blur(22px);
+  border-bottom: 1px solid #c4b5fd24;
+  box-shadow: 0 10px 35px #10071820;
+}
+
+.identity small {
+  color: var(--premium-gold);
+}
+
+.nav > a:not(.nav-cta) {
+  transition: color .3s, transform .3s;
+}
+
+.nav > a:not(.nav-cta):hover {
+  color: var(--premium-light);
+  transform: translateY(-2px);
+}
+
+.nav-cta,
+.button-red {
+  background: linear-gradient(
+    115deg,
+    #6d28d9,
+    #8b5cf6,
+    #a78bfa
+  );
+  border: 1px solid #c4b5fd55;
+  box-shadow: 0 9px 26px #7c3aed40;
+  transition: .3s ease;
+}
+
+.nav-cta:hover,
+.button-red:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px #7c3aed66;
+}
+
+/* HERO SECTION */
+.hero {
+  background: var(--premium-bg);
+}
+
+.hero-bg {
+  background:
+    radial-gradient(
+      ellipse at 78% 45%,
+      #6d28d944,
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 15% 80%,
+      #8b5cf622,
+      transparent 40%
+    ),
+    linear-gradient(
+      110deg,
+      #100d17,
+      #21152f,
+      #100d17
+    );
+}
+
+.hero-bg:after {
+  background: linear-gradient(
+    90deg,
+    #100d17 0%,
+    #100d17dd 43%,
+    #100d1740 100%
+  );
+}
+
+.hero h1 em,
+.feature-copy h2 em,
+.story-copy h2 em,
+.gallery h2 em,
+.banner-inner h2 em,
+.contact-title h2 em {
+  color: var(--premium-light);
+}
+
+.eyebrow span {
+  background: var(--premium-violet);
+  box-shadow: 0 0 14px var(--premium-violet);
+}
+
+.hero-kicker {
+  color: var(--premium-light);
+}
+
+.food-glow {
+  background: radial-gradient(
+    circle,
+    #8b5cf677,
+    transparent 68%
+  );
+}
+
+.hero-orbit {
+  border-color: #c4b5fd44;
+}
+
+.hero-sticker {
+  background: linear-gradient(
+    145deg,
+    #8b5cf6,
+    #5b21b6
+  );
+  border: 1px solid var(--premium-light);
+  box-shadow: 0 12px 34px #5b21b655;
+}
+
+/* FLOATING FOOD ANIMATION */
+@keyframes premiumFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateY(-13px) rotate(2deg);
+  }
+}
+
+.hero-food .hero-chicken {
+  animation: premiumFloat 7s ease-in-out infinite;
+  filter: drop-shadow(0 24px 40px #05020888);
+}
+
+/* MARQUEE */
+.marquee {
+  background: linear-gradient(
+    90deg,
+    #5b21b6,
+    #7c3aed,
+    #5b21b6
+  );
+}
+
+.marquee-track b {
+  color: var(--premium-gold);
+}
+
+/* MENU SECTION */
+.menu-section {
+  background: #fbf9ff;
+}
+
+.eyebrow.dark span {
+  background: var(--premium-violet);
+}
+
+.section-head h2,
+.story-copy h2,
+.contact-title h2 {
+  color: #241a32;
+}
+
+.red {
+  color: var(--premium-purple);
+}
+
+/* FILTERS AND SEARCH */
+.filter {
+  background: white;
+  border: 1px solid #e4dced;
+  color: #62576f;
+  transition: .25s ease;
+}
+
+.filter:hover,
+.filter.active {
+  background: var(--premium-purple);
+  color: white;
+  border-color: var(--premium-purple);
+  box-shadow: 0 7px 18px #6d28d930;
+}
+
+.search {
+  background: white;
+  border: 1px solid #e7e0ef;
+  box-shadow: 0 5px 18px #24133408;
+}
+
+.search:focus-within {
+  border-color: var(--premium-violet);
+  box-shadow: 0 0 0 4px #8b5cf61c;
+}
+
+/* PRODUCT CARDS */
+.product {
+  background: white;
+  border: 1px solid #eee8f5;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px #2413340a;
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.product:hover {
+  transform: translateY(-8px);
+  border-color: var(--premium-light);
+  box-shadow: 0 20px 45px #4c1d951b;
+}
+
+.product-image {
+  overflow: hidden;
+  background: #eee8f5;
+}
+
+.product-image img {
+  transition: transform .7s ease;
+}
+
+.product:hover .product-image img {
+  transform: scale(1.075);
+}
+
+.product-badge {
+  background: var(--premium-purple);
+  color: white;
+  border-radius: 4px;
+}
+
+.product-category {
+  color: var(--premium-violet);
+}
+
+.product h3 {
+  color: #261b35;
+}
+
+.product p {
+  color: #766d80;
+}
+
+.price {
+  color: var(--premium-purple);
+}
+
+.add-button {
+  background: var(--premium-dark);
+  color: white;
+  border-radius: 4px;
+  transition: .25s ease;
+}
+
+.add-button:hover {
+  background: var(--premium-purple);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px #7c3aed35;
+}
+
+/* FEATURE SECTION */
+.feature {
+  background: #171020;
+}
+
+.feature-copy h2 {
+  color: white;
+}
+
+.feature-copy h2 em {
+  color: var(--premium-light);
+}
+
+.under-link {
+  color: var(--premium-light);
+}
+
+/* OUR STORY */
+.story {
+  background: #f2edf9;
+}
+
+.story-copy p {
+  color: #756b80;
+}
+
+.photo-frame {
+  border-color: var(--premium-violet);
+}
+
+.photo-note {
+  background: var(--premium-dark);
+  color: white;
+}
+
+/* GALLERY */
+.gallery {
+  background: linear-gradient(
+    145deg,
+    #130d1d,
+    #21152f,
+    #160f22
+  );
+}
+
+.gallery-grid figure {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.gallery-grid img {
+  transition: transform .8s ease;
+}
+
+.gallery-grid figure:hover img {
+  transform: scale(1.08);
+}
+
+/* ORDER BANNER */
+.order-banner {
+  background-image: linear-gradient(
+    90deg,
+    #160e22f5,
+    #21152fb8
+  ),
+  url("https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1800&q=85");
+}
+
+.order-banner h2 em {
+  color: var(--premium-light);
+}
+
+/* CONTACT */
+.contact {
+  background: #f7f3fb;
+}
+
+.info-row > span {
+  background: white;
+  color: var(--premium-purple);
+  border: 1px solid #ece4f5;
+  border-radius: 8px;
+}
+
+.info-row b {
+  color: #2b2037;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--premium-bg);
+  border-top: 1px solid #c4b5fd20;
+}
+
+.footer > p {
+  color: var(--premium-light);
+}
+
+/* SHOPPING CART */
+.cart-float {
+  background: linear-gradient(
+    115deg,
+    #6d28d9,
+    #8b5cf6
+  );
+  border: 1px solid #c4b5fd66;
+  border-radius: 7px;
+  box-shadow: 0 12px 32px #4c1d9540;
+  transition: .25s ease;
+}
+
+.cart-float:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px #4c1d9560;
+}
+
+.cart-float b {
+  background: #21152f;
+}
+
+.cart-panel {
+  box-shadow: -20px 0 65px #10071825;
+}
+
+.cart-checkout input:focus,
+.cart-checkout select:focus,
+.cart-checkout textarea:focus {
+  border-color: var(--premium-violet);
+  box-shadow: 0 0 0 3px #8b5cf61c;
+  outline: none;
+}
+
+/* WHATSAPP */
+.whatsapp-float {
+  transition: transform .25s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+/* SCROLL REVEAL */
+.reveal {
+  transition:
+    opacity .85s ease,
+    transform .85s cubic-bezier(.18,.72,.2,1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* MOBILE RESPONSIVENESS */
+@media(max-width:700px) {
+  .nav {
+    background: rgba(19,13,29,.98);
+    backdrop-filter: blur(20px);
+  }
+
+  .hero-bg:after {
+    background: linear-gradient(
+      180deg,
+      #100d17 0%,
+      #100d17e8 48%,
+      #100d1766 100%
+    );
+  }
+
+  .hero-food .hero-chicken {
+    animation-duration: 9s;
+  }
+
+  .product {
+    border-radius: 11px;
+  }
+
+  .feature-image:after {
+    background: linear-gradient(
+      0deg,
+      #171020,
+      transparent 62%
+    );
+  }
+}
+
+/* ACCESSIBILITY */
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .hero-food .hero-chicken {
+    animation: none;
+  }
+}
+
