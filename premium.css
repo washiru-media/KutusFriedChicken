@@ -597,4 +597,271 @@ body {
   }
 }
 
+/* =========================================
+   KUTUS FRIED CHICKEN — PREMIUM V3
+   Cinematic Animations & Interactions
+========================================= */
+
+/* HERO FOOD PRESENTATION */
+
+@keyframes chickenEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(65px) scale(.82) rotate(-9deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0);
+  }
+}
+
+@keyframes chickenFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(2deg);
+  }
+}
+
+.hero-food {
+  animation: chickenEntrance 1.3s cubic-bezier(.16,1,.3,1) both;
+}
+
+.hero-food .hero-chicken {
+  animation: chickenFloat 7s ease-in-out 1.3s infinite;
+  filter: drop-shadow(0 25px 45px #0009);
+}
+
+/* PREMIUM ORBIT EFFECTS */
+
+@keyframes orbitRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.hero-orbit.orbit-one {
+  animation: orbitRotate 24s linear infinite;
+}
+
+.hero-orbit.orbit-two {
+  animation: orbitRotate 32s linear infinite reverse;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    opacity: .55;
+    transform: scale(.94);
+  }
+  50% {
+    opacity: .95;
+    transform: scale(1.12);
+  }
+}
+
+.food-glow {
+  animation: glowPulse 5s ease-in-out infinite;
+}
+
+/* FRESHLY PRESENTED MENU CARDS */
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.product {
+  animation: cardReveal .75s cubic-bezier(.16,1,.3,1) both;
+}
+
+.product:nth-child(1) { animation-delay: .05s; }
+.product:nth-child(2) { animation-delay: .12s; }
+.product:nth-child(3) { animation-delay: .19s; }
+.product:nth-child(4) { animation-delay: .26s; }
+.product:nth-child(5) { animation-delay: .33s; }
+.product:nth-child(6) { animation-delay: .40s; }
+.product:nth-child(7) { animation-delay: .47s; }
+.product:nth-child(8) { animation-delay: .54s; }
+.product:nth-child(9) { animation-delay: .61s; }
+
+/* IMAGE PRESENTATION */
+
+.product-image {
+  overflow: hidden;
+  position: relative;
+}
+
+.product-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    transparent 65%,
+    #160d2520
+  );
+  opacity: 0;
+  transition: opacity .4s ease;
+}
+
+.product:hover .product-image::after {
+  opacity: 1;
+}
+
+.product-image img {
+  transition:
+    transform .8s cubic-bezier(.2,.7,.2,1),
+    filter .5s ease;
+}
+
+.product:hover .product-image img {
+  transform: scale(1.09);
+  filter: saturate(1.13) contrast(1.03);
+}
+
+/* INTERACTIVE ORDER BUTTON */
+
+.add-button {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform .25s ease,
+    background .25s ease,
+    box-shadow .25s ease;
+}
+
+.add-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    #ffffff55,
+    transparent
+  );
+  transition: left .6s ease;
+}
+
+.add-button:hover::before {
+  left: 150%;
+}
+
+.add-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px #6d28d944;
+}
+
+.add-button:active {
+  transform: scale(.96);
+}
+
+/* PREMIUM MARQUEE */
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* GALLERY IMAGE TRANSITIONS */
+
+.gallery-grid figure {
+  overflow: hidden;
+  position: relative;
+}
+
+.gallery-grid img {
+  transition: transform .9s cubic-bezier(.2,.7,.2,1);
+}
+
+.gallery-grid figure:hover img {
+  transform: scale(1.09);
+}
+
+.gallery-grid figcaption {
+  transition: transform .35s ease;
+}
+
+.gallery-grid figure:hover figcaption {
+  transform: translateY(-5px);
+}
+
+/* SECTION REVEAL POLISH */
+
+.reveal {
+  transition:
+    opacity .9s ease,
+    transform .9s cubic-bezier(.16,1,.3,1);
+}
+
+/* NAVIGATION INTERACTION */
+
+.nav a {
+  transition:
+    color .25s ease,
+    transform .25s ease;
+}
+
+.nav a:hover {
+  transform: translateY(-2px);
+}
+
+/* CART INTERACTION */
+
+.cart-float {
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+.cart-float:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 38px #6d28d966;
+}
+
+/* MOBILE PERFORMANCE */
+
+@media(max-width:700px) {
+  .hero-food {
+    animation-duration: 1s;
+  }
+
+  .product:hover {
+    transform: translateY(-3px);
+  }
+
+  .product:nth-child(n) {
+    animation-duration: .55s;
+  }
+
+  .marquee-track {
+    animation-duration: 38s;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 
