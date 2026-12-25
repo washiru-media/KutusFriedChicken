@@ -24,5 +24,48 @@
  const wa=`https://wa.me/${phone}?text=${encodeURIComponent("Hello Kutus Fried Chicken & Chips. I'd like to make an enquiry.")}`;$("#contactWhatsApp").href=wa;$("#whatsappFloat").href=wa;
  $("#navToggle").onclick=()=>$("#nav").classList.toggle("open");$("#nav").querySelectorAll("a").forEach(a=>a.onclick=()=>$("#nav").classList.remove("open"));
  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target);}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
- renderFilters();renderMenu();renderCart();
+ 
+renderFilters();
+renderMenu();
+renderCart();
+
+/* PREMIUM PRODUCT SCROLL ANIMATIONS */
+
+const productMotionObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-in-view");
+        productMotionObserver.unobserve(entry.target);
+      }
+    });
+  },
+  {
+    threshold: 0.12,
+    rootMargin: "0px 0px -30px 0px"
+  }
+);
+
+function watchProductCards() {
+  document
+    .querySelectorAll("#products .product:not(.motion-ready)")
+    .forEach(card => {
+      card.classList.add("motion-ready");
+      productMotionObserver.observe(card);
+    });
+}
+
+/* Watch products created by JavaScript */
+const productListObserver = new MutationObserver(
+  watchProductCards
+);
+
+productListObserver.observe(
+  document.querySelector("#products"),
+  { childList: true }
+);
+
+/* Observe the initial menu products */
+watchProductCards();
+
 })();
